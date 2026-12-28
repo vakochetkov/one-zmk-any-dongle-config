@@ -99,9 +99,10 @@ parse_config:
     LEFT: ←
     RIGHT: →
 
-    C_PP: ⏯
-    C_NEXT: ⏭️
-    C_PREV: ⏮️
+    # words, not ⏯ ⏭ ⏮: the PNG renderer has no font with those symbols
+    C_PP: Play Pause
+    C_NEXT: Next
+    C_PREV: Prev
 
     # defaults
     AMPERSAND: '&'
@@ -169,5 +170,9 @@ parse_config:
     UNDER: _
     UNDERSCORE: _
 draw_config:
+  n_columns: 2
   footer_text: 'Created with <a href="https://github.com/caksoylar/keymap-drawer">keymap-drawer</a>'
   dark_mode: auto
+  # A font the PNG renderer (resvg) can find; without it the PNG has no text.
+  svg_extra_style: |
+    svg.keymap { font-family: "DejaVu Sans", "Helvetica Neue", Arial, sans-serif; }

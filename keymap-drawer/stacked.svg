@@ -1,0 +1,431 @@
+<svg width="1410" height="531" viewBox="0 0 1410 531" class="keymap" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<style>/* inherit to force styles through use tags */
+svg path {
+    fill: inherit;
+}
+
+/* font and background color specifications */
+svg.keymap {
+    font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace;
+    font-size: 14px;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    fill: #24292e;
+}
+
+/* default key styling */
+rect.key {
+    fill: #f6f8fa;
+}
+
+rect.key, rect.combo {
+    stroke: #c9cccf;
+    stroke-width: 1;
+}
+
+/* default key side styling, only used is draw_key_sides is set */
+rect.side {
+    filter: brightness(90%);
+}
+
+/* color accent for combo boxes */
+rect.combo, rect.combo-separate {
+    fill: #cdf;
+}
+
+/* color accent for held keys */
+rect.held, rect.combo.held {
+    fill: #fdd;
+}
+
+/* color accent for ghost (optional) keys */
+rect.ghost, rect.combo.ghost {
+    stroke-dasharray: 4, 4;
+    stroke-width: 2;
+}
+
+text {
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+/* styling for layer labels */
+text.label {
+    font-weight: bold;
+    text-anchor: start;
+    stroke: white;
+    stroke-width: 4;
+    paint-order: stroke;
+}
+
+/* styling for optional footer */
+text.footer {
+    text-anchor: end;
+    dominant-baseline: auto;
+    stroke: white;
+    stroke-width: 4;
+    paint-order: stroke;
+}
+
+/* styling for combo tap, and key non-tap label text */
+text.combo, text.hold, text.shifted, text.left, text.right, text.tl, text.tr, text.bl, text.br {
+    font-size: 11px;
+}
+
+text.hold, text.bl, text.br {
+    text-anchor: middle;
+    dominant-baseline: auto;
+}
+
+text.shifted, text.tl, text.tr {
+    text-anchor: middle;
+    dominant-baseline: hanging;
+}
+
+text.left, text.tl, text.bl {
+    text-anchor: start;
+}
+
+text.right, text.tr, text.br {
+    text-anchor: end;
+}
+
+text.layer-activator {
+    text-decoration: underline;
+}
+
+/* styling for hold/shifted label text in combo box */
+text.combo.hold, text.combo.shifted, text.combo.left, text.combo.right {
+    font-size: 8px;
+}
+
+/* lighter symbol for transparent keys */
+text.trans {
+    fill: #7b7e81;
+}
+
+/* styling for combo dendrons */
+path.combo {
+    stroke-width: 1;
+    stroke: gray;
+    fill: none;
+}
+
+/* Start Tabler Icons Cleanup */
+/* cannot use height/width with glyphs */
+.icon-tabler > path {
+    fill: inherit;
+    stroke: inherit;
+    stroke-width: 2;
+}
+/* hide tabler's default box */
+.icon-tabler > path[stroke="none"][fill="none"] {
+    visibility: hidden;
+}
+/* End Tabler Icons Cleanup */
+
+svg.keymap { font-family: "DejaVu Sans", "Helvetica Neue", Arial, sans-serif; }
+rect.key { fill: #ffffff; stroke: #9aa3ad; }
+rect.key.legend { fill: #f1f5f9; stroke: #475569; stroke-width: 2; }
+text.tap { font-size: 17px; font-weight: bold; fill: #1f2937; }
+text.hold { font-size: 10px; fill: #6b7280; dominant-baseline: middle; }
+text.tl, text.tr, text.bl, text.br { font-size: 11px; font-weight: bold; }
+text.tl { fill: #15803d; }
+text.tr { fill: #1d4ed8; }
+text.br { fill: #b91c1c; }
+</style>
+<g transform="translate(30, 0)" class="layer-Ergonaut One · all layers">
+<text x="0" y="20" class="label" id="Ergonaut-One--all-layers">Ergonaut One · all layers</text>
+<g transform="translate(0, 40)">
+<g transform="translate(45, 79)" class="key base keypos-0">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">]</text>
+<text x="0" y="17" class="key base hold">Gui</text>
+<text x="-40" y="-40" class="key base tl">F1</text>
+<text x="40" y="-40" class="key base tr">NumLk</text>
+<text x="40" y="40" class="key base br">Boot</text>
+</g>
+<g transform="translate(135, 79)" class="key base keypos-1">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">Q</text>
+<text x="-40" y="-40" class="key base tl">F2</text>
+<text x="40" y="-40" class="key base tr">KP/</text>
+</g>
+<g transform="translate(225, 56)" class="key base keypos-2">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">W</text>
+<text x="-40" y="-40" class="key base tl">F3</text>
+<text x="40" y="-40" class="key base tr">KP7</text>
+</g>
+<g transform="translate(315, 45)" class="key base keypos-3">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">E</text>
+<text x="-40" y="-40" class="key base tl">F4</text>
+<text x="40" y="-40" class="key base tr">KP8</text>
+</g>
+<g transform="translate(405, 56)" class="key base keypos-4">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">R</text>
+<text x="-40" y="-40" class="key base tl">F5</text>
+<text x="40" y="-40" class="key base tr">KP9</text>
+<text x="40" y="40" class="key base br">USB</text>
+</g>
+<g transform="translate(495, 68)" class="key base keypos-5">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">T</text>
+<text x="-40" y="-40" class="key base tl">F6</text>
+<text x="40" y="-40" class="key base tr">KP−</text>
+<text x="40" y="40" class="key base br">BLE</text>
+</g>
+<g transform="translate(855, 68)" class="key base keypos-6">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">Y</text>
+<text x="-40" y="-40" class="key base tl">F7</text>
+<text x="40" y="-40" class="key base tr">Vol+</text>
+<text x="40" y="40" class="key base br">BLE</text>
+</g>
+<g transform="translate(945, 56)" class="key base keypos-7">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">U</text>
+<text x="-40" y="-40" class="key base tl">F8</text>
+<text x="40" y="-40" class="key base tr">Home</text>
+<text x="40" y="40" class="key base br">USB</text>
+</g>
+<g transform="translate(1035, 45)" class="key base keypos-8">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">I</text>
+<text x="-40" y="-40" class="key base tl">F9</text>
+<text x="40" y="-40" class="key base tr">PrtSc</text>
+</g>
+<g transform="translate(1125, 56)" class="key base keypos-9">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">O</text>
+<text x="-40" y="-40" class="key base tl">F10</text>
+<text x="40" y="-40" class="key base tr">PgUp</text>
+</g>
+<g transform="translate(1215, 79)" class="key base keypos-10">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">P</text>
+<text x="-40" y="-40" class="key base tl">F11</text>
+<text x="40" y="-40" class="key base tr">ScrLk</text>
+</g>
+<g transform="translate(1305, 79)" class="key base keypos-11">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">[</text>
+<text x="-40" y="-40" class="key base tl">F12</text>
+<text x="40" y="-40" class="key base tr">Caps</text>
+<text x="40" y="40" class="key base br">Boot</text>
+</g>
+<g transform="translate(45, 169)" class="key base keypos-12">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">`</text>
+<text x="0" y="17" class="key base hold">Ctrl</text>
+<text x="-40" y="-40" class="key base tl">+</text>
+<text x="40" y="-40" class="key base tr">=</text>
+<text x="40" y="40" class="key base br">BT clr</text>
+</g>
+<g transform="translate(135, 169)" class="key base keypos-13">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">A</text>
+<text x="-40" y="-40" class="key base tl">!</text>
+<text x="40" y="-40" class="key base tr">KP*</text>
+<text x="40" y="40" class="key base br">BT1</text>
+</g>
+<g transform="translate(225, 146)" class="key base keypos-14">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">S</text>
+<text x="-40" y="-40" class="key base tl">@</text>
+<text x="40" y="-40" class="key base tr">KP4</text>
+<text x="40" y="40" class="key base br">BT2</text>
+</g>
+<g transform="translate(315, 135)" class="key base keypos-15">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">D</text>
+<text x="-40" y="-40" class="key base tl">#</text>
+<text x="40" y="-40" class="key base tr">KP5</text>
+<text x="40" y="40" class="key base br">BT3</text>
+</g>
+<g transform="translate(405, 146)" class="key base keypos-16">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">F</text>
+<text x="-40" y="-40" class="key base tl">$</text>
+<text x="40" y="-40" class="key base tr">KP6</text>
+<text x="40" y="40" class="key base br">BT4</text>
+</g>
+<g transform="translate(495, 158)" class="key base keypos-17">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">G</text>
+<text x="-40" y="-40" class="key base tl">%</text>
+<text x="40" y="-40" class="key base tr">KP+</text>
+<text x="40" y="40" class="key base br">BT5</text>
+</g>
+<g transform="translate(855, 158)" class="key base keypos-18">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">H</text>
+<text x="-40" y="-40" class="key base tl">^</text>
+<text x="40" y="-40" class="key base tr">Mute</text>
+<text x="40" y="40" class="key base br">BT5</text>
+</g>
+<g transform="translate(945, 146)" class="key base keypos-19">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">J</text>
+<text x="-40" y="-40" class="key base tl">&amp;</text>
+<text x="40" y="-40" class="key base tr">←</text>
+<text x="40" y="40" class="key base br">BT4</text>
+</g>
+<g transform="translate(1035, 135)" class="key base keypos-20">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">K</text>
+<text x="-40" y="-40" class="key base tl">*</text>
+<text x="40" y="-40" class="key base tr">↑</text>
+<text x="40" y="40" class="key base br">BT3</text>
+</g>
+<g transform="translate(1125, 146)" class="key base keypos-21">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">L</text>
+<text x="-40" y="-40" class="key base tl">(</text>
+<text x="40" y="-40" class="key base tr">→</text>
+<text x="40" y="40" class="key base br">BT2</text>
+</g>
+<g transform="translate(1215, 169)" class="key base keypos-22">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">;</text>
+<text x="-40" y="-40" class="key base tl">)</text>
+<text x="40" y="-40" class="key base tr">Ins</text>
+<text x="40" y="40" class="key base br">BT1</text>
+</g>
+<g transform="translate(1305, 169)" class="key base keypos-23">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">&#x27;</text>
+<text x="0" y="17" class="key base hold">Ctrl</text>
+<text x="-40" y="-40" class="key base tl">-</text>
+<text x="40" y="-40" class="key base tr">Menu</text>
+<text x="40" y="40" class="key base br">BT clr</text>
+</g>
+<g transform="translate(45, 259)" class="key base keypos-24">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">-</text>
+<text x="0" y="17" class="key base hold">Alt</text>
+<text x="-40" y="-40" class="key base tl">=</text>
+<text x="40" y="-40" class="key base tr">Gui</text>
+<text x="40" y="40" class="key base br">Reset</text>
+</g>
+<g transform="translate(135, 259)" class="key base keypos-25">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">Z</text>
+<text x="-40" y="-40" class="key base tl">1</text>
+<text x="40" y="-40" class="key base tr">KP0</text>
+</g>
+<g transform="translate(225, 236)" class="key base keypos-26">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">X</text>
+<text x="-40" y="-40" class="key base tl">2</text>
+<text x="40" y="-40" class="key base tr">KP1</text>
+</g>
+<g transform="translate(315, 225)" class="key base keypos-27">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">C</text>
+<text x="-40" y="-40" class="key base tl">3</text>
+<text x="40" y="-40" class="key base tr">KP2</text>
+<text x="40" y="40" class="key base br">Play</text>
+</g>
+<g transform="translate(405, 236)" class="key base keypos-28">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">V</text>
+<text x="-40" y="-40" class="key base tl">4</text>
+<text x="40" y="-40" class="key base tr">KP3</text>
+<text x="40" y="40" class="key base br">Prev</text>
+</g>
+<g transform="translate(495, 248)" class="key base keypos-29">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">B</text>
+<text x="-40" y="-40" class="key base tl">5</text>
+<text x="40" y="-40" class="key base tr">KP.</text>
+<text x="40" y="40" class="key base br">Next</text>
+</g>
+<g transform="translate(855, 248)" class="key base keypos-30">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">N</text>
+<text x="-40" y="-40" class="key base tl">6</text>
+<text x="40" y="-40" class="key base tr">Vol−</text>
+<text x="40" y="40" class="key base br">Prev</text>
+</g>
+<g transform="translate(945, 236)" class="key base keypos-31">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">M</text>
+<text x="-40" y="-40" class="key base tl">7</text>
+<text x="40" y="-40" class="key base tr">End</text>
+<text x="40" y="40" class="key base br">Next</text>
+</g>
+<g transform="translate(1035, 225)" class="key base keypos-32">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">,</text>
+<text x="-40" y="-40" class="key base tl">8</text>
+<text x="40" y="-40" class="key base tr">↓</text>
+<text x="40" y="40" class="key base br">Play</text>
+</g>
+<g transform="translate(1125, 236)" class="key base keypos-33">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">.</text>
+<text x="-40" y="-40" class="key base tl">9</text>
+<text x="40" y="-40" class="key base tr">PgDn</text>
+</g>
+<g transform="translate(1215, 259)" class="key base keypos-34">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="0" class="key base tap">/</text>
+<text x="-40" y="-40" class="key base tl">0</text>
+<text x="40" y="-40" class="key base tr">Pause</text>
+</g>
+<g transform="translate(1305, 259)" class="key base keypos-35">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">\</text>
+<text x="0" y="17" class="key base hold">Alt</text>
+<text x="-40" y="-40" class="key base tl">Alt</text>
+<text x="40" y="-40" class="key base tr">Alt</text>
+<text x="40" y="40" class="key base br">Reset</text>
+</g>
+<g transform="translate(360, 338)" class="key base keypos-36">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">↹</text>
+<text x="0" y="17" class="key base hold">raise</text>
+<text x="40" y="-40" class="key base tr">●</text>
+<text x="40" y="40" class="key base br">●</text>
+</g>
+<g transform="translate(460, 351) rotate(15.0)" class="key base keypos-37">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">␣</text>
+<text x="0" y="17" class="key base hold">Shift</text>
+</g>
+<g transform="translate(554, 389) rotate(30.0)" class="key base keypos-38">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">⏎</text>
+<text x="0" y="17" class="key base hold">lower</text>
+<text x="-40" y="-40" class="key base tl">●</text>
+<text x="40" y="40" class="key base br">●</text>
+</g>
+<g transform="translate(796, 389) rotate(-30.0)" class="key base keypos-39">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">Esc</text>
+<text x="0" y="17" class="key base hold">lower</text>
+</g>
+<g transform="translate(890, 351) rotate(-15.0)" class="key base keypos-40">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">⌫</text>
+<text x="0" y="17" class="key base hold">Shift</text>
+</g>
+<g transform="translate(990, 338)" class="key base keypos-41">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key base"/>
+<text x="0" y="-7" class="key base tap">⌦</text>
+<text x="0" y="17" class="key base hold">raise</text>
+</g>
+<g transform="translate(675, 158)" class="key legend keypos-42">
+<rect rx="6" ry="6" x="-42" y="-42" width="84" height="84" class="key legend"/>
+<text x="0" y="-7" class="key legend tap">BASE</text>
+<text x="0" y="17" class="key legend hold">hold</text>
+<text x="-40" y="-40" class="key legend tl">LWR</text>
+<text x="40" y="-40" class="key legend tr">RSE</text>
+<text x="40" y="40" class="key legend br">ADJ</text>
+</g>
+</g>
+</g>
+<text x="1380.0" y="511.0" class="footer">LWR (lower) green ↖ · RSE (raise) blue ↗ · ADJ (adjust) red ↘ · ● = key you hold · grey = hold</text></svg>
