@@ -4,19 +4,21 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'config/*.keymap'
-      - 'config/includes/*.dtsi'
+      - 'config/boards/shields/ergonaut_one/*.keymap'
       - keymap-drawer/config.yaml
       - .github/workflows/draw-keymaps.yml
 
 jobs:
   draw:
-    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+    # Pinned: workflow and keymap-drawer from the same release.
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@v0.23.0
     with:
-      keymap_patterns: 'config/*.keymap'
+      # The keymap lives in the shield folder, not in config/.
+      keymap_patterns: 'config/boards/shields/ergonaut_one/*.keymap'
       config_path: keymap-drawer/config.yaml
       output_folder: keymap-drawer
-      install_branch: main
-      amend_commit: true
+      install_version: '0.23.0'
+      # Add a separate "keymap-drawer render" commit instead of rewriting yours.
+      amend_commit: false
       draw_args: "ergonaut_one:'-k corne_rotated -l LAYOUT_split_3x6_3'"
       json_path: keymap-drawer/layouts
