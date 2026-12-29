@@ -1,0 +1,205 @@
+layers:
+  Ergonaut One · all layers:
+  - t: ']'
+    type: base
+    h: Gui
+    tl: F1
+    tr: NumLk
+    br: Boot
+  - t: Q
+    type: base
+    tl: F2
+    tr: KP/
+  - t: W
+    type: base
+    tl: F3
+    tr: KP7
+  - t: E
+    type: base
+    tl: F4
+    tr: KP8
+  - t: R
+    type: base
+    tl: F5
+    tr: KP9
+    br: USB
+  - t: T
+    type: base
+    tl: F6
+    tr: KP−
+    br: BLE
+  - t: Y
+    type: base
+    tl: F7
+    tr: Vol+
+    br: BLE
+  - t: U
+    type: base
+    tl: F8
+    tr: Home
+    br: USB
+  - t: I
+    type: base
+    tl: F9
+    tr: PrtSc
+  - t: O
+    type: base
+    tl: F10
+    tr: PgUp
+  - t: P
+    type: base
+    tl: F11
+    tr: ScrLk
+  - t: '['
+    type: base
+    tl: F12
+    tr: Caps
+    br: Boot
+  - t: '`'
+    type: base
+    h: Ctrl
+    tl: +
+    tr: '='
+    br: BT clr
+  - t: A
+    type: base
+    tl: '!'
+    tr: KP*
+    br: BT1
+  - t: S
+    type: base
+    tl: '@'
+    tr: KP4
+    br: BT2
+  - t: D
+    type: base
+    tl: '#'
+    tr: KP5
+    br: BT3
+  - t: F
+    type: base
+    tl: $
+    tr: KP6
+    br: BT4
+  - t: G
+    type: base
+    tl: '%'
+    tr: KP+
+    br: BT5
+  - t: H
+    type: base
+    tl: ^
+    tr: Mute
+    br: BT5
+  - t: J
+    type: base
+    tl: '&'
+    tr: ←
+    br: BT4
+  - t: K
+    type: base
+    tl: '*'
+    tr: ↑
+    br: BT3
+  - t: L
+    type: base
+    tl: (
+    tr: →
+    br: BT2
+  - t: ;
+    type: base
+    tl: )
+    tr: Ins
+    br: BT1
+  - t: ''''
+    type: base
+    h: Ctrl
+    tl: '-'
+    tr: Menu
+    br: BT clr
+  - t: '-'
+    type: base
+    h: Alt
+    tl: '='
+    tr: Gui
+    br: Reset
+  - t: Z
+    type: base
+    tl: '1'
+    tr: KP0
+  - t: X
+    type: base
+    tl: '2'
+    tr: KP1
+  - t: C
+    type: base
+    tl: '3'
+    tr: KP2
+    br: Play
+  - t: V
+    type: base
+    tl: '4'
+    tr: KP3
+    br: Prev
+  - t: B
+    type: base
+    tl: '5'
+    tr: KP.
+    br: Next
+  - t: N
+    type: base
+    tl: '6'
+    tr: Vol−
+    br: Prev
+  - t: M
+    type: base
+    tl: '7'
+    tr: End
+    br: Next
+  - t: ','
+    type: base
+    tl: '8'
+    tr: ↓
+    br: Play
+  - t: .
+    type: base
+    tl: '9'
+    tr: PgDn
+  - t: /
+    type: base
+    tl: '0'
+    tr: Pause
+  - t: \
+    type: base
+    h: Alt
+    tl: Alt
+    tr: Alt
+    br: Reset
+  - t: ↹
+    type: base
+    h: raise
+    tr: ●
+    br: ●
+  - t: ␣
+    type: base
+    h: Shift
+  - t: ⏎
+    type: base
+    h: lower
+    tl: ●
+    br: ●
+  - t: Esc
+    type: base
+    h: lower
+  - t: ⌫
+    type: base
+    h: Shift
+  - t: ⌦
+    type: base
+    h: raise
+  - t: BASE
+    h: hold
+    tl: LWR
+    tr: RSE
+    br: ADJ
+    type: legend

@@ -1,3 +1,4 @@
+layout: {zmk_keyboard: ergonaut_one}
 layers:
   default:
   - {t: ']', h: Gui}
@@ -156,12 +157,12 @@ layers:
   - Reset
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - Play Pause
+  - Prev
+  - Next
+  - Prev
+  - Next
+  - Play Pause
   - ''
   - ''
   - Reset

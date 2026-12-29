@@ -1,0 +1,51 @@
+# Redraws the printable keymap charts (keymap-drawer/ergonaut_one.* and stacked.*)
+# whenever the keymap or the drawing config changes, and commits the result to
+# the same branch as github-actions[bot]. Pull before your next push.
+# Commits made with GITHUB_TOKEN do not start other workflows, so this does not loop
+# and does not trigger a second firmware build.
+name: Draw keymap
+
+on:
+  push:
+    paths:
+      - config/boards/shields/ergonaut_one/ergonaut_one.keymap
+      - config/ergonaut_one.json
+      - keymap-drawer/config.yaml
+      - keymap-drawer/config-stacked.yaml
+      - keymap-drawer/make_stacked.py
+      - keymap-drawer/draw.sh
+      - .github/workflows/draw.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: draw-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install keymap-drawer, resvg and fonts
+        run: |
+          sudo apt-get install -y --no-install-recommends fonts-dejavu-core
+          pip install keymap-drawer==0.23.0 resvg-py==0.5.0 pyyaml
+
+      - name: Draw
+        run: keymap-drawer/draw.sh
+
+      - name: Commit if changed
+        run: |
+          git add keymap-drawer/*.svg keymap-drawer/*.png keymap-drawer/*.yaml keymap-drawer/*.json
+          if git diff --cached --quiet; then
+            echo "Chart already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898583+github-actions[bot]@users.noreply.github.com"
+          git commit -m "keymap-drawer: redraw chart"
+          git push

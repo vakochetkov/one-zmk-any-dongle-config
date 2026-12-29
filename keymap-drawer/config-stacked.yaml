@@ -1,0 +1,20 @@
+# keymap-drawer config for the one-picture chart (keymap-drawer/stacked.svg).
+# Centre = BASE (default layer) tap, bottom = its hold, corners = other layers (see make_stacked.py).
+draw_config:
+  key_w: 90
+  key_h: 90
+  inner_pad_w: 3
+  inner_pad_h: 3
+  outer_pad_h: 40
+  append_colon_to_layer_header: false
+  footer_text: 'LWR (lower) green ↖ · RSE (raise) blue ↗ · ADJ (adjust) red ↘ · ● = key you hold · grey = hold'
+  svg_extra_style: |
+    svg.keymap { font-family: "DejaVu Sans", "Helvetica Neue", Arial, sans-serif; }
+    rect.key { fill: #ffffff; stroke: #9aa3ad; }
+    rect.key.legend { fill: #f1f5f9; stroke: #475569; stroke-width: 2; }
+    text.tap { font-size: 17px; font-weight: bold; fill: #1f2937; }
+    text.hold { font-size: 10px; fill: #6b7280; dominant-baseline: middle; }
+    text.tl, text.tr, text.bl, text.br { font-size: 11px; font-weight: bold; }
+    text.tl { fill: #15803d; }
+    text.tr { fill: #1d4ed8; }
+    text.br { fill: #b91c1c; }
